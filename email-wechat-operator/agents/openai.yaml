@@ -1,0 +1,4 @@
+interface:
+  display_name: "Email WeChat Operator"
+  short_description: "Operate email from WeChat-style commands"
+  default_prompt: "Use $email-wechat-operator to set up email alerts and mobile reply commands."
